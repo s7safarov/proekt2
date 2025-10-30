@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GymBar</title>
+  <link rel="stylesheet" href="contacts.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+        <img src="images/gym.jpg" alt="">
+    </div>
+        <nav>
+            <a href="index.html">Главная</a> 
+            <a href="about.html">О нас</a>
+            <a href="service.html">Услуги</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
+        <div class="loginPage">
+          <a href=""><img src="images/avatar.png" alt=""></a>
+          <a href="php/authPage.php">Войти</a>
+        </div>
+  </header>
+
+  <main class="contacts">
+
+  <section class="contact-info">
+    <div class="info-image">
+      <img src="images/zal.jpg" alt="">
+    </div>
+    <div class="info-text">
+      <h3>Наши контакты</h3>
+      <ul>
+        <li><span class="icon">📍</span> г. Москва, ул. Примерная, 2</li>
+        <li><span class="icon">🕓</span>Часы работы:
+ПН-ВС 07:00 - 24:00</li>
+<li><span class="icon">🛍️</span>Отдел продаж:
+с 10:00 до 22:00</li>
+        <li><span class="icon">📞</span> +7 999 123-45-67</li>
+        <li><span class="icon">📧</span> info@gym.ru</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact-form">
+    <div class="form-container">
+      <h3>Свяжитесь с нами</h3>
+      <p>
+        Остались вопросы? Заполните форму, и мы свяжемся с вами в ближайшее время.
+      </p>
+      <form action="#" method="post">
+        <input type="text" name="name" placeholder="Имя" required>
+        <div class="double">
+        <input type="tel" name="phone" placeholder="Телефон" required>
+        <input type="email" name="email" placeholder="E-mail" required>
+        </div>
+        <textarea name="message" placeholder="Сообщение"></textarea>
+        <button type="submit">Отправить</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="map">
+    <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A41aa09ba791e782004b0edbcd457619547d360625636b4cdf7d69799d4441615&amp;source=constructor" frameborder="0"></iframe>
+  </section>
+
+</main>
+
+  <footer>
+
+    <div class="info">
+        <nav>
+            <a href="index.html">Главная</a> 
+            <a href="about.html">О нас</a>
+            <a href="service.html">Услуги</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
+    </div>
+
+    <div class="contact">
+      <p>📞 +7 999 123-45-67</p>
+      <p>📧 info@gymbar.com</p>
+
+      <div class="networks">
+
+        <div class="social">
+            <a class="social-networks" href="#"><img src="images/vk2.png" alt=""></a>
+
+             <a class="social-networks1" href="#"><img src="images/tg2.png" alt=""></a>
+        </div>
+            
+      <a class="btn-primary" href="#contact-form">Связаться с нами</a>
+      </div>
+
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,246 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+header{
+    height: 16vh;
+    display: flex;
+    background-color: #AC3636;
+    color: white;
+    align-items: center;
+    justify-content: space-around;
+    gap: 100px;
+}
+.title{
+    text-align: center;
+    display: flex;
+    gap: 20px;
+    font-size: 60px;
+}
+.title a{
+    color: white;
+    text-decoration: none;
+}
+.nav a, .footer-box a{
+    text-decoration: none;
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.login{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.login a{
+    text-decoration: none;
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+.first-section{
+    background-image: url('../media/fon.png');
+    height: 84vh;
+    display: flex;
+    justify-content: center; 
+}
+.banner{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height: 200px;
+    align-items: center;
+    justify-content: center;
+    margin: 300px 0px 0px 0px;
+    text-align: center;
+    border-radius: 15px;
+    color: white;
+    font-size: 70px;
+    box-shadow: 10px;
+    text-shadow: 1px 5px 5px rgb(0, 0, 0);
+}
+.second-section{
+    height: 50vh;
+    display: flex;
+    text-align: center;
+    background-color: rgba(197, 197, 197, 0.877);
+    flex-direction: column;
+    justify-content: space-around;
+    background-image: linear-gradient(#AC3636, #2b2b2b);
+}
+.title-second-section{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    color: white;
+    text-decoration: underline;
+}
+.tickets{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    
+}
+.tickets div{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    color: white;
+    background-image: linear-gradient(#b32c2c, #5304048c);
+    width: 200px;
+    height: 250px;
+    border-radius: 10px;
+    align-items: center;
+    box-shadow: 10px 15px 20px 3px rgb(24, 24, 24);
+    text-shadow: 1px 5px 5px rgb(0, 0, 0);
+}
+.tickets button{
+    background-color: #353535;
+    height: 50px;
+    width: 100px;
+    border-radius: 10px;
+    color: white;
+    font-size: 23px;
+}
+.footer{
+    color: white;
+    height: 25vh;
+    background-color: #2b2b2b;
+}
+.footer-box{ 
+    display: flex;
+    align-items: end;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.number{
+    padding-right: 20px;
+}
+
+.social{
+    display: flex;
+    gap: 23px;
+    padding-right: 35px;
+} 
+
+.god-help{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+}
+
+@media (max-width: 375px) {
+    *{
+    margin: 0;
+    padding: 0;
+}
+header{
+    height: 10vh;
+    display: flex;
+    background-color: #AC3636;
+    color: white;
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px;
+}
+.title{
+    text-align: center;
+    display: flex;
+    gap: 10px;
+    font-size: 25px;
+}
+.title a{
+     color: white;
+    text-decoration: none;
+}
+
+.title img{
+    width: 50px;
+}
+
+.nav a, .footer-box a{
+    text-decoration: none;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.login{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.login a{
+    text-decoration: none;
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.first-section{
+    background-image: url('../media/fon.png');
+    background-size: cover;
+    height: 40vh;
+    display: flex;
+    justify-content: center; 
+}
+
+.banner{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+    margin: 150px 0px 0px 0px;
+    text-align: center;
+    border-radius: 15px;
+    color: white;
+    font-size: 20px;
+    box-shadow: 10px;
+    text-shadow: 1px 5px 5px rgb(0, 0, 0);
+}
+
+.second-section{
+    height: 50vh;
+    display: flex;
+    text-align: center;
+    background-color: rgba(197, 197, 197, 0.877);
+    flex-direction: column;
+    justify-content: space-around;
+    background-image: linear-gradient(#AC3636, #2b2b2b);
+}
+.title-second-section{
+    font-size: 30px;
+    color: white;
+    text-decoration: underline;
+}
+.tickets{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    
+}
+.tickets div{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    color: white;
+    background-image: linear-gradient(#b32c2c, #5304048c);
+    width: 200px;
+    height: 250px;
+    border-radius: 10px;
+    align-items: center;
+    box-shadow: 10px 15px 20px 3px rgb(24, 24, 24);
+    text-shadow: 1px 5px 5px rgb(0, 0, 0);
+}
+.tickets button{
+    background-color: #353535;
+    height: 50px;
+    width: 100px;
+    border-radius: 10px;
+    color: white;
+    font-size: 23px;
+}
+}
